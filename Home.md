@@ -6,4 +6,8 @@ Welcome to the Mini-Game Wiki. This space is designed to help players, contribut
 - **Build Extensions:** Interested in adding new features or mechanics to the game? Learn how to develop extensions here.
 - **Comment on New Ideas:** Participate in discussions about upcoming features and game mechanics.
 - **Understand the Game:** Explore detailed documentation to enhance your gameplay experience.
-- **Contribute to Development:** Whether you're a seasoned developer or a coding enthusiast, you can contribute by submitting pull requests or coding new features.
+- **Contribute to Development:** Whether you're a seasoned developer or a coding enthusiast, you can contribute by submitting pull requests or coding new
+features.
++ **Documentation:** The wiki will be used for documenting the code of the game.
+#### State of the wiki:
+The wiki is a work-in-progress and will be expanded in the future.
