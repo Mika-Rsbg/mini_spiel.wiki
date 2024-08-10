@@ -1,4 +1,3 @@
-## Welcome to the Mini-Game wiki!
 Welcome to the Mini-Game Wiki. This space is designed to help players, contributors, and developers get the most out of the Mini-Game. Whether you're here to learn, play, or contribute, you've come to the right place!
 #### Purpose of the wiki:
 - **Submit Bug Reports:** If you encounter any issues while playing, you can report them here to help us improve the game.
