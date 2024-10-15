@@ -23,7 +23,7 @@ The first printed line:
 The second printed line displays the given content.
 
 #### Example:
-``````````````
+```python
 gameInteraction = Interaction()
 
 # Notify the player with a text message
@@ -31,7 +31,7 @@ gameInteraction.notifyPlayer("text", "You found a sword!")
 
 # Notify the player with a list response (assuming dict_responses is defined)
 gameInteraction.notifyPlayer("list", "food_options")
-``````````````
+```
 Output:
 ``````````````
 !-----
@@ -57,12 +57,12 @@ Waits for the player to input their response.
 Returns the player's input as a string.
 
 #### Example:
-``````````````
+```python
 gameInteraction = Interaction()
 
 # Ask the player to choose an action
 action = gameInteraction.getPlayerResponse("What do you want to do?")
-``````````````
+```
 Output:
 ``````````````
 What do you want to do? >
@@ -72,7 +72,7 @@ What do you want to do? >
 
 ### Usage in the Game Logic
 Below is a short example of how these two functions are used in the game logic:
-``````````````
+```python
 class Interaction(Game):
     def __init__(self):
         Game.__init__(self)
@@ -96,7 +96,7 @@ class Interaction(Game):
 #Example execution
 gameInteraction = Interaction()
 gameInteraction.request_action()
-``````````````
+```
 This example asks the player to perform an action and calls corresponding methods based on the input.
 
 ***
